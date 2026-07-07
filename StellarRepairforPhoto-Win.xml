@@ -1,0 +1,336 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<XML_DIZ_INFO>
+	<MASTER_PAD_VERSION_INFO>
+		<MASTER_PAD_EDITOR>GSA Auto SoftSubmit v8.37 https://www.gsa-online.de/product/softsubmit/</MASTER_PAD_EDITOR>
+		<MASTER_PAD_URL>https://www.gsa-online.de/product/softsubmit/</MASTER_PAD_URL>
+		<MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+		<MASTER_PAD_INFO>Portable Application Description, or PAD(TM) 2004 Association of Software Professionals (ASP)http://www.asp-shareware.org/pad is a data set standard and specification that is commercialsoftware publishers to disseminate certified information about their software application. The PAD format is copyright of the ASP and cannot be used without the formal licensing and permission of both the Association of Software Professionals and its agent AppVisor.com.</MASTER_PAD_INFO>
+		<CERTIFIED>N</CERTIFIED>
+		<CERTIFICATE_ID></CERTIFICATE_ID>
+		<CERTIFICATE_LICENSE></CERTIFICATE_LICENSE>
+	</MASTER_PAD_VERSION_INFO>
+	<Company_Info>
+		<PublisherID></PublisherID>
+		<Company_Name>Stellar Data Recovery Inc.</Company_Name>
+		<Country>United States</Country>
+		<State_Province>Texas</State_Province>
+		<City_Town>Houston</City_Town>
+		<Zip_Postal_Code>TX77092-8227</Zip_Postal_Code>
+		<Address_1>10301 Northwest Freeway Suite 314,</Address_1>
+		<Address_2></Address_2>
+		<Company_WebSite_URL>http://stellardata-recovery.com/</Company_WebSite_URL>
+		<Contact_Info>
+			<Contact_First_Name>Sunil</Contact_First_Name>
+			<Contact_Last_Name>Chandna</Contact_Last_Name>
+			<Contact_Email>partners@stellarinfo.com</Contact_Email>
+			<Author_First_Name>Sunil</Author_First_Name>
+			<Author_Last_Name>Chandna</Author_Last_Name>
+			<Author_Email>partners@stellarinfo.com</Author_Email>
+			<Contact_Phone></Contact_Phone>
+		</Contact_Info>
+		<Support_Info>
+			<Sales_Email>partners@stellarinfo.com</Sales_Email>
+			<Support_Email>partners@stellarinfo.com</Support_Email>
+			<General_Email>partners@stellarinfo.com</General_Email>
+			<Sales_Phone></Sales_Phone>
+			<Support_Phone></Support_Phone>
+			<General_Phone></General_Phone>
+			<Fax_Phone></Fax_Phone>
+		</Support_Info>
+		<GooglePlusPage></GooglePlusPage>
+		<LinkedinPage></LinkedinPage>
+		<TwitterCompanyPage></TwitterCompanyPage>
+		<FacebookCompanyPage></FacebookCompanyPage>
+		<CompanyStorePage></CompanyStorePage>
+	</Company_Info>
+	<Program_Info>
+		<Program_Name>Stellar Repair for Photo</Program_Name>
+		<Program_Version>8.9.0.0</Program_Version>
+		<Program_Release_Month>05</Program_Release_Month>
+		<Program_Release_Day>01</Program_Release_Day>
+		<Program_Release_Year>2026</Program_Release_Year>
+		<Program_Cost_Dollars>39.99</Program_Cost_Dollars>
+		<Program_Cost_Other_Code>USD</Program_Cost_Other_Code>
+		<Program_Cost_Other>39.99</Program_Cost_Other>
+		<Program_Type>Demo</Program_Type>
+		<Program_Category_Class>System Utilities::Other</Program_Category_Class>
+		<Program_Specific_Category>Utilities</Program_Specific_Category>
+		<Program_Categories>System Utilities::Other, System utilities, Utilities</Program_Categories>
+		<Program_Release_Status>Major Update</Program_Release_Status>
+		<Program_Install_Support>Install and Uninstall</Program_Install_Support>
+		<Program_OS_Support>Windows 11, 10, 8.1, 8 Windows Server 2022, 2019, 2016</Program_OS_Support>
+		<Program_Language>	English, Deutsch, Français, Italiano, Español, 日本語 , 한국어, Português Brasileiro, Dutch, हिंदी</Program_Language>
+		<Program_Change_Info>Bug reported while downloading protection files is resolved.</Program_Change_Info>
+		<Program_System_Requirements>Intel compatible (x64-based processor), 4 GB minimum, 250 MB, Windows 11, 10, 8.1, 8, 7</Program_System_Requirements>
+		<Limitations>None</Limitations>
+		<Awards>http://www.techradar.com/news/software/recover-lost-photos-how-to-repair-corrupt-images-1117764/2</Awards>
+		<File_Info>
+			<File_Size_Bytes>72123472</File_Size_Bytes>
+			<File_Size_K>70433</File_Size_K>
+			<File_Size_MB>68.78</File_Size_MB>
+			<Filename_Versioned>srfpho04.exe</Filename_Versioned>
+			<Filename_Previous>srfpho03.exe</Filename_Previous>
+			<Filename_Generic>srfpho.exe</Filename_Generic>
+			<Filename_Long>stellar_repair_for_photo.exe</Filename_Long>
+		</File_Info>
+		<Expire_Info>
+			<Has_Expire_Info>Y</Has_Expire_Info>
+			<Expire_Count></Expire_Count>
+			<Expire_Based_On>Either/Or</Expire_Based_On>
+			<Expire_Other_Info>None</Expire_Other_Info>
+			<Expire_Year></Expire_Year>
+			<Expire_Month></Expire_Month>
+			<Expire_Day></Expire_Day>
+		</Expire_Info>
+		<FacebookFanPage></FacebookFanPage>
+		<videolink1url></videolink1url>
+		<videolink2url></videolink2url>
+		<Includes_JAVA_VM>N</Includes_JAVA_VM>
+		<Includes_DirectX>N</Includes_DirectX>
+		<Includes_VB_Runtime>N</Includes_VB_Runtime>
+		<GooglePlusProductPage></GooglePlusProductPage>
+		<FacebookProductPage></FacebookProductPage>
+		<GooglePlusFanPage></GooglePlusFanPage>
+	</Program_Info>
+	<Web_Info>
+		<Application_URLs>
+			<Application_Info_URL>https://www.stellardata-recovery.com/jpeg-repair-win.php</Application_Info_URL>
+			<Application_Order_URL>https://secure.2checkout.com/order/checkout.php?PRODS=4607228&amp;QTY=1&amp;CART=1&amp;SRC=Download&amp;__c=1&amp;CARD=1</Application_Order_URL>
+			<Application_Screenshot_URL>https://www.stellardata-recovery.com/public/keditor/upload/668b85ed6ab65_Stellar-Photo-Repair-1.png</Application_Screenshot_URL>
+			<Application_Icon_URL>https://www.stellardata-recovery.com/public/keditor/upload/668b87fc417f8_Stellar-Repair-for-Photo-Win.png</Application_Icon_URL>
+			<Application_XML_File_URL>http://stellar-info.com/pad/StellarRepairforPhoto-Win.xml</Application_XML_File_URL>
+			<Video_Link_1_URL></Video_Link_1_URL>
+			<Video_Link_2_URL></Video_Link_2_URL>
+		</Application_URLs>
+		<Download_URLs>
+			<Primary_Download_URL>https://cloud.stellardatarecovery.com/avangate/StellarRepairforPhotoWindows.exe</Primary_Download_URL>
+			<Secondary_Download_URL></Secondary_Download_URL>
+			<Additional_Download_URL_1></Additional_Download_URL_1>
+			<Additional_Download_URL_2></Additional_Download_URL_2>
+		</Download_URLs>
+	</Web_Info>
+	<Program_Descriptions>
+<English>
+<Keywords>photo repair, photo repair software, repair corrupt photo, photo repair tool</Keywords>
+<Char_Desc_45> Photo Repair Tool to Fix Corrupt Photos </Char_Desc_45>
+<Char_Desc_80> Repair damaged, grainy, distorted, corrupt JPEG, RAW other photo file formats. </Char_Desc_80>
+<Char_Desc_250> Stellar Repair for Photo repairs corrupt photos of major file formats and devices including DSLRs, camcorders, Android phones iPhone. Supported file formats include JPEG, TIFF, HEIC, ARW, CR2, CR3, CRW, DNG, NRW, ORF, PEF, RAF, SR2, SRF, and RW2. </Char_Desc_250>
+<Char_Desc_450> Stellar Repair for Photo software quickly repairs corrupt, broken, or distorted photos. It extracts thumbnail files from severely corrupt images. Along with JPEG, this software repairs other image file formats, including RAW, from popular cameras like Sony, Canon, and Nikon. Stellar Repair for Photo can simultaneously repair multiple photos in one go. The new update brings a minor bug fix reported while downloading protection files. </Char_Desc_450>
+<Char_Desc_2000> Stellar Repair for Photo is the best photo repair software that allows users to repair corrupt, broken, or distorted photos. This advanced photo repair software supports various image file formats from popular cameras like Sony, Canon, Nikon, and more. It can also repair photos stored on memory cards, hard drives, solid-state drives, etc. This software can fix blurry, grainy, or pixelated, photos; and repair photos that give errors while opening. The software can fix uncompressed RAW files and extract thumbnail files from it. Supported image file formats include ARW, CR2, CR3, CRW, DNG, ERF, MRW, NEF, NRW, ORF, PEF, RAF, SR2, RW2, SRF, TIFF, and HEIC files. Stellar Repair for Photos can simultaneously repair multiple corrupt image files of same or different formats. The software also supports thumbnail file recovery for severely corrupt photos. In case your images are severely corrupt, you can use the Advance Repair option, which uses a ‘sample file’ to fix complex corruption issues. Once repaired, you can preview photos and along with their thumbnails and save the repaired images to a location of your choice. Stellar Repair for Photo offers a very simple yet intuitive UI, which enables even novice users to repair their corrupt or distorted photos with ease. This software is compatible with Windows 11, 10, 8.1, 8, 7, Windows Server 2022, 2019 and 2016. You can download a free demo of Stellar Repair for Photo to test this software's capabilities. The demo version allows you to repair and preview repaired images. To save the repaired image files, you will need to activate the software buy purchasing it from the official website or activating it from within the software. The software can be activated using an Activation Key provided via email. The latest version 8.9.0.0 is a minor update that patches a bug causing users to encounter a false malware trigger while downloading protection files. </Char_Desc_2000>
+</English>
+</Program_Descriptions>
+<Permissions>
+		<Distribution_Permissions>Without change we are happy to distribute our products</Distribution_Permissions>
+		<EULA>We provide free preview but for getting the data user need to buy</EULA>
+	</Permissions>
+	<RoboSoft>
+		<Publish_on_CD>TRUE</Publish_on_CD>
+	</RoboSoft>
+	<Affiliates>
+		<Affiliates_FORM>Y</Affiliates_FORM>
+		<Affiliates_VERSION>1.4</Affiliates_VERSION>
+		<Affiliates_URL>http://www.asp-shareware.org/pad/extensions/Affiliates.htm</Affiliates_URL>
+		<Affiliates_Information_Page></Affiliates_Information_Page>
+		<Affiliates_Avangate_Order_Page></Affiliates_Avangate_Order_Page>
+		<Affiliates_Avangate_Vendor_ID></Affiliates_Avangate_Vendor_ID>
+		<Affiliates_Avangate_Product_ID></Affiliates_Avangate_Product_ID>
+		<Affiliates_Avangate_Maximum_Commission_Rate></Affiliates_Avangate_Maximum_Commission_Rate>
+		<Affiliates_BMTMicro_Order_Page></Affiliates_BMTMicro_Order_Page>
+		<Affiliates_BMTMicro_Vendor_ID></Affiliates_BMTMicro_Vendor_ID>
+		<Affiliates_BMTMicro_Product_ID></Affiliates_BMTMicro_Product_ID>
+		<Affiliates_BMTMicro_Maximum_Commission_Rate></Affiliates_BMTMicro_Maximum_Commission_Rate>
+		<Affiliates_Cleverbridge_Order_Page></Affiliates_Cleverbridge_Order_Page>
+		<Affiliates_Cleverbridge_Vendor_ID></Affiliates_Cleverbridge_Vendor_ID>
+		<Affiliates_Cleverbridge_Product_ID></Affiliates_Cleverbridge_Product_ID>
+		<Affiliates_Cleverbridge_Maximum_Commission_Rate></Affiliates_Cleverbridge_Maximum_Commission_Rate>
+		<Affiliates_clixGalore_Order_Page></Affiliates_clixGalore_Order_Page>
+		<Affiliates_clixGalore_Vendor_ID></Affiliates_clixGalore_Vendor_ID>
+		<Affiliates_clixGalore_Product_ID></Affiliates_clixGalore_Product_ID>
+		<Affiliates_clixGalore_Maximum_Commission_Rate></Affiliates_clixGalore_Maximum_Commission_Rate>
+		<Affiliates_CommissionJunction_Order_Page></Affiliates_CommissionJunction_Order_Page>
+		<Affiliates_CommissionJunction_Vendor_ID></Affiliates_CommissionJunction_Vendor_ID>
+		<Affiliates_CommissionJunction_Product_ID></Affiliates_CommissionJunction_Product_ID>
+		<Affiliates_CommissionJunction_Maximum_Commission_Rate></Affiliates_CommissionJunction_Maximum_Commission_Rate>
+		<Affiliates_DigiBuy_Order_Page></Affiliates_DigiBuy_Order_Page>
+		<Affiliates_DigiBuy_Vendor_ID></Affiliates_DigiBuy_Vendor_ID>
+		<Affiliates_DigiBuy_Product_ID></Affiliates_DigiBuy_Product_ID>
+		<Affiliates_DigiBuy_Maximum_Commission_Rate></Affiliates_DigiBuy_Maximum_Commission_Rate>
+		<Affiliates_DigitalCandle_Order_Page></Affiliates_DigitalCandle_Order_Page>
+		<Affiliates_DigitalCandle_Vendor_ID></Affiliates_DigitalCandle_Vendor_ID>
+		<Affiliates_DigitalCandle_Product_ID></Affiliates_DigitalCandle_Product_ID>
+		<Affiliates_DigitalCandle_Maximum_Commission_Rate></Affiliates_DigitalCandle_Maximum_Commission_Rate>
+		<Affiliates_Emetrix_Order_Page></Affiliates_Emetrix_Order_Page>
+		<Affiliates_Emetrix_Vendor_ID></Affiliates_Emetrix_Vendor_ID>
+		<Affiliates_Emetrix_Product_ID></Affiliates_Emetrix_Product_ID>
+		<Affiliates_Emetrix_Maximum_Commission_Rate></Affiliates_Emetrix_Maximum_Commission_Rate>
+		<Affiliates_eSellerate_Order_Page></Affiliates_eSellerate_Order_Page>
+		<Affiliates_eSellerate_Vendor_ID></Affiliates_eSellerate_Vendor_ID>
+		<Affiliates_eSellerate_Product_ID></Affiliates_eSellerate_Product_ID>
+		<Affiliates_eSellerate_Maximum_Commission_Rate></Affiliates_eSellerate_Maximum_Commission_Rate>
+		<Affiliates_iPortis_Order_Page></Affiliates_iPortis_Order_Page>
+		<Affiliates_iPortis_Vendor_ID></Affiliates_iPortis_Vendor_ID>
+		<Affiliates_iPortis_Product_ID></Affiliates_iPortis_Product_ID>
+		<Affiliates_iPortis_Maximum_Commission_Rate></Affiliates_iPortis_Maximum_Commission_Rate>
+		<Affiliates_Kagi_Order_Page></Affiliates_Kagi_Order_Page>
+		<Affiliates_Kagi_Vendor_ID></Affiliates_Kagi_Vendor_ID>
+		<Affiliates_Kagi_Product_ID></Affiliates_Kagi_Product_ID>
+		<Affiliates_Kagi_Maximum_Commission_Rate></Affiliates_Kagi_Maximum_Commission_Rate>
+		<Affiliates_LinkShare_Order_Page></Affiliates_LinkShare_Order_Page>
+		<Affiliates_LinkShare_Vendor_ID></Affiliates_LinkShare_Vendor_ID>
+		<Affiliates_LinkShare_Product_ID></Affiliates_LinkShare_Product_ID>
+		<Affiliates_LinkShare_Maximum_Commission_Rate></Affiliates_LinkShare_Maximum_Commission_Rate>
+		<Affiliates_NorthStarSol_Order_Page></Affiliates_NorthStarSol_Order_Page>
+		<Affiliates_NorthStarSol_Vendor_ID></Affiliates_NorthStarSol_Vendor_ID>
+		<Affiliates_NorthStarSol_Product_ID></Affiliates_NorthStarSol_Product_ID>
+		<Affiliates_NorthStarSol_Maximum_Commission_Rate></Affiliates_NorthStarSol_Maximum_Commission_Rate>
+		<Affiliates_OneNetworkDirect_Order_Page></Affiliates_OneNetworkDirect_Order_Page>
+		<Affiliates_OneNetworkDirect_Vendor_ID></Affiliates_OneNetworkDirect_Vendor_ID>
+		<Affiliates_OneNetworkDirect_Product_ID></Affiliates_OneNetworkDirect_Product_ID>
+		<Affiliates_OneNetworkDirect_Maximum_Commission_Rate></Affiliates_OneNetworkDirect_Maximum_Commission_Rate>
+		<Affiliates_Order1_Order_Page></Affiliates_Order1_Order_Page>
+		<Affiliates_Order1_Vendor_ID></Affiliates_Order1_Vendor_ID>
+		<Affiliates_Order1_Product_ID></Affiliates_Order1_Product_ID>
+		<Affiliates_Order1_Maximum_Commission_Rate></Affiliates_Order1_Maximum_Commission_Rate>
+		<Affiliates_Osolis_Order_Page></Affiliates_Osolis_Order_Page>
+		<Affiliates_Osolis_Vendor_ID></Affiliates_Osolis_Vendor_ID>
+		<Affiliates_Osolis_Product_ID></Affiliates_Osolis_Product_ID>
+		<Affiliates_Osolis_Maximum_Commission_Rate></Affiliates_Osolis_Maximum_Commission_Rate>
+		<Affiliates_PayPro_Order_Page></Affiliates_PayPro_Order_Page>
+		<Affiliates_PayPro_Vendor_ID></Affiliates_PayPro_Vendor_ID>
+		<Affiliates_PayPro_Product_ID></Affiliates_PayPro_Product_ID>
+		<Affiliates_PayPro_Maximum_Commission_Rate></Affiliates_PayPro_Maximum_Commission_Rate>
+		<Affiliates_Plimus_Order_Page></Affiliates_Plimus_Order_Page>
+		<Affiliates_Plimus_Vendor_ID></Affiliates_Plimus_Vendor_ID>
+		<Affiliates_Plimus_Product_ID></Affiliates_Plimus_Product_ID>
+		<Affiliates_Plimus_Maximum_Commission_Rate></Affiliates_Plimus_Maximum_Commission_Rate>
+		<Affiliates_Regnet_Order_Page></Affiliates_Regnet_Order_Page>
+		<Affiliates_Regnet_Vendor_ID></Affiliates_Regnet_Vendor_ID>
+		<Affiliates_Regnet_Product_ID></Affiliates_Regnet_Product_ID>
+		<Affiliates_Regnet_Maximum_Commission_Rate></Affiliates_Regnet_Maximum_Commission_Rate>
+		<Affiliates_Regnow_Order_Page></Affiliates_Regnow_Order_Page>
+		<Affiliates_Regnow_Vendor_ID></Affiliates_Regnow_Vendor_ID>
+		<Affiliates_Regnow_Product_ID></Affiliates_Regnow_Product_ID>
+		<Affiliates_Regnow_Maximum_Commission_Rate></Affiliates_Regnow_Maximum_Commission_Rate>
+		<Affiliates_Regsoft_Order_Page></Affiliates_Regsoft_Order_Page>
+		<Affiliates_Regsoft_Vendor_ID></Affiliates_Regsoft_Vendor_ID>
+		<Affiliates_Regsoft_Product_ID></Affiliates_Regsoft_Product_ID>
+		<Affiliates_Regsoft_Maximum_Commission_Rate></Affiliates_Regsoft_Maximum_Commission_Rate>
+		<Affiliates_ShareIt_Order_Page></Affiliates_ShareIt_Order_Page>
+		<Affiliates_ShareIt_Vendor_ID></Affiliates_ShareIt_Vendor_ID>
+		<Affiliates_ShareIt_Product_ID></Affiliates_ShareIt_Product_ID>
+		<Affiliates_ShareIt_Maximum_Commission_Rate></Affiliates_ShareIt_Maximum_Commission_Rate>
+		<Affiliates_Shareasale_Order_Page></Affiliates_Shareasale_Order_Page>
+		<Affiliates_Shareasale_Vendor_ID></Affiliates_Shareasale_Vendor_ID>
+		<Affiliates_Shareasale_Product_ID></Affiliates_Shareasale_Product_ID>
+		<Affiliates_Shareasale_Maximum_Commission_Rate></Affiliates_Shareasale_Maximum_Commission_Rate>
+		<Affiliates_SWReg_Order_Page></Affiliates_SWReg_Order_Page>
+		<Affiliates_SWReg_Vendor_ID></Affiliates_SWReg_Vendor_ID>
+		<Affiliates_SWReg_Product_ID></Affiliates_SWReg_Product_ID>
+		<Affiliates_SWReg_Maximum_Commission_Rate></Affiliates_SWReg_Maximum_Commission_Rate>
+		<Affiliates_V-Share_Order_Page></Affiliates_V-Share_Order_Page>
+		<Affiliates_V-Share_Vendor_ID></Affiliates_V-Share_Vendor_ID>
+		<Affiliates_V-Share_Product_ID></Affiliates_V-Share_Product_ID>
+		<Affiliates_V-Share_Maximum_Commission_Rate></Affiliates_V-Share_Maximum_Commission_Rate>
+		<Affiliates_VFree_Order_Page></Affiliates_VFree_Order_Page>
+		<Affiliates_VFree_Vendor_ID></Affiliates_VFree_Vendor_ID>
+		<Affiliates_VFree_Product_ID></Affiliates_VFree_Product_ID>
+		<Affiliates_VFree_Maximum_Commission_Rate></Affiliates_VFree_Maximum_Commission_Rate>
+		<Affiliates_Yaskifo_Order_Page></Affiliates_Yaskifo_Order_Page>
+		<Affiliates_Yaskifo_Vendor_ID></Affiliates_Yaskifo_Vendor_ID>
+		<Affiliates_Yaskifo_Product_ID></Affiliates_Yaskifo_Product_ID>
+		<Affiliates_Yaskifo_Maximum_Commission_Rate></Affiliates_Yaskifo_Maximum_Commission_Rate>
+	</Affiliates>
+	<PADRING>
+		<PADRING_FORM>Y</PADRING_FORM>
+		<PADRING>http://www.gsa-online.de/files/clip_spider.xml
+http://www.gsa-online.de/files/delphi_induc_virus_remover.xml
+http://www.gsa-online.de/files/el_killer.xml
+http://www.gsa-online.de/files/genom2005.xml
+http://www.gsa-online.de/files/staffftp.xml
+http://www.gsa-online.de/files/captcha_breaker.xml
+http://www.gsa-online.de/files/autostart_cleaner.xml
+http://www.gsa-online.de/files/jobfinder.xml
+http://www.gsa-online.de/files/softsubmit.xml
+http://www.gsa-online.de/files/website_submitter.xml
+http://www.gsa-online.de/files/buchhalter.xml
+http://www.gsa-online.de/files/targeted_email_finder.xml
+http://www.gsa-online.de/files/image_analyser_batch.xml
+http://www.gsa-online.de/files/avguard.xml
+http://www.gsa-online.de/files/regnow_statistics.xml
+http://www.gsa-online.de/files/file_rescue.xml
+http://www.gsa-online.de/files/image_analyser.xml
+http://www.gsa-online.de/files/search_engine_ranker.xml
+http://www.gsa-online.de/files/app.xml
+http://www.gsa-online.de/files/cleandrive.xml
+http://www.gsa-online.de/files/seo_indexer.xml
+http://www.gsa-online.de/files/photo_manager.xml
+http://www.gsa-online.de/files/address_completion.xml
+http://www.gsa-online.de/files/backup_manager.xml
+http://www.gsa-online.de/files/email_spider.xml
+http://www.gsa-online.de/files/image_spider.xml
+http://www.gsa-online.de/files/radio_stream_recorder.xml
+http://www.gsa-online.de/files/email_verifier.xml</PADRING>
+	</PADRING>
+	<Simtel>
+		<Simtel_FORM>Y</Simtel_FORM>
+		<SIMTEL_FORM_VER>1.6 11/26/2002</SIMTEL_FORM_VER>
+		<Simtel_Platform>Select - Other Platform (blank)</Simtel_Platform>
+		<Simtel_Category>System utilities</Simtel_Category>
+	</Simtel>
+	<site>
+		<site_form>Y</site_form>
+		<site_version>1.0</site_version>
+		<site_url>https://www.gsa-online.de/product/softsubmit/</site_url>
+		<site_description>This PAD extension allows you to add your site info into your PAD file. This info can be used by site submission software or by web directories themselves.</site_description>
+		<site_site_title>Stellar Repair for Photo</site_site_title>
+		<site_site_url>https://www.stellardata-recovery.com/jpeg-repair-win.php</site_site_url>
+		<site_keywords></site_keywords>
+		<site_description_100></site_description_100>
+		<site_description_250></site_description_250>
+		<site_description_450></site_description_450>
+		<site_contact_first_name>Sunil</site_contact_first_name>
+		<site_contact_last_name>Chandna</site_contact_last_name>
+		<site_contact_email>partners@stellarinfo.com</site_contact_email>
+	</site>
+	<Download_Link_Points_To_Non_Binary_File>TRUE</Download_Link_Points_To_Non_Binary_File>
+	<OnlineShops>
+		<OnlineShops_FORM>Y</OnlineShops_FORM>
+		<OnlineShops_VERSION>1.0</OnlineShops_VERSION>
+		<OnlineShops_PalmGear>on</OnlineShops_PalmGear>
+		<OnlineShops_PocketLand>on</OnlineShops_PocketLand>
+		<OnlineShops_PDAssi>on</OnlineShops_PDAssi>
+		<OnlineShops_PDATopSoft>on</OnlineShops_PDATopSoft>
+		<OnlineShops_PocketGear>on</OnlineShops_PocketGear>
+		<OnlineShops_Softonic>on</OnlineShops_Softonic>
+		<OnlineShops_Winowin>on</OnlineShops_Winowin>
+		<OnlineShops_SoftSearch>on</OnlineShops_SoftSearch>
+		<OnlineShops_Handango_Agreement>on</OnlineShops_Handango_Agreement>
+		<OnlineShops_Handango>on</OnlineShops_Handango>
+	</OnlineShops>
+	<DeuPAD>
+		<DeuPAD_Extension_Version>2.00</DeuPAD_Extension_Version>
+		<DeuPAD_Extension_Info>DeuPad extention was added for compatibility reason. PAD was edited with GSA Auto SoftSubmit at www.gsa-online.de.</DeuPAD_Extension_Info>
+		<SAVE_Member>N</SAVE_Member>
+		<SAVE_Member_Number></SAVE_Member_Number>
+		<Program_Cost_EUR>28.98</Program_Cost_EUR>
+	</DeuPAD>
+	<PADmap>
+		<PADmap_FORM>Y</PADmap_FORM>
+		<PADmap_DESCRIPTION>Link to plain text file containing all your PAD URLs from current host</PADmap_DESCRIPTION>
+		<PADmap_VERSION>1.0</PADmap_VERSION>
+		<PADmap_URL>http://www.padmaps.org/padmap.htm</PADmap_URL>
+		<PADmap_SCOPE>Company</PADmap_SCOPE>
+		<PADmap_Location>https://stellar-info.com/pad/StellarRepairforPhoto-Win.xml</PADmap_Location>
+	</PADmap>
+	<Dynamic_PAD>
+		<General>
+			<DP_Pad_Enabled>TRUE</DP_Pad_Enabled>
+			<DP_AtFormFill_Enabled>TRUE</DP_AtFormFill_Enabled>
+			<DP_Distributive_Enabled>TRUE</DP_Distributive_Enabled>
+			<DP_Script_Base_URL>http://repository.appvisor.com/</DP_Script_Base_URL>
+			<DP_Pad_Mask>Stellar_Repair_for_Photo_pad.xml</DP_Pad_Mask>
+			<DP_Distributive_Primary_URL>https://cloud.stellardatarecovery.com/download/StellarRepairforPhotoWindows.exe</DP_Distributive_Primary_URL>
+			<DP_Distributive_Mask>StellarRepairforPhotoWindows.exe</DP_Distributive_Mask>
+		</General>
+	</Dynamic_PAD>
+</XML_DIZ_INFO>
